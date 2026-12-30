@@ -3,6 +3,6 @@ type: Floor
 name: Pyrite
 description: A naturally occurring iron sulfide mineral.
 variants: 3
-itemDrop: pyrite
+itemDrop:raw_pyrite
 playerUnmineable: false
 speedMultiplier: 1.0
