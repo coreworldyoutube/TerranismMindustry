@@ -3,7 +3,7 @@ name: tiny drill
 description: tiny tiny drill baby.
 
 size: 1
-tier: 1
+tier: 2
 drillTime: 500
 
 itemCapacity: 17
