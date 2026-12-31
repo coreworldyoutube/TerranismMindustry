@@ -1,0 +1,11 @@
+name: steam
+description: Water vapor.
+
+color: BFC8D0
+gasColor: E8F4FF
+
+gas: true
+
+temperature: 1.0
+heatCapacity: 0.4
+viscosity: 0.1
