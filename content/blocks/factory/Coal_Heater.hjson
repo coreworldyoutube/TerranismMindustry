@@ -1,0 +1,16 @@
+type: HeatProducer
+name: Coal Heater
+description: coal is heating on front blocks.
+
+size: 1
+
+heatOutput: 20
+warmupRate: 0.01
+
+itemCapacity: 10
+
+hasPower: false
+
+consumes: {
+    item: coal
+}
