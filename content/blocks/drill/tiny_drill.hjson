@@ -1,0 +1,29 @@
+type: Drill
+name: tiny drill
+description: tiny tiny drill baby.
+
+size: 1
+tier: 1
+drillTime: 500
+
+itemCapacity: 17
+
+drawMineItem: true
+drawSpinSprite: true
+
+rotateSpeed: 1
+warmupSpeed: 0.02
+
+consumes: {
+    liquid: {
+        liquid: water
+        amount: 0.13
+        booster: true
+    }
+}
+
+requirements: [
+    clay/5
+]
+
+category: production
