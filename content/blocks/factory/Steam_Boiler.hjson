@@ -6,14 +6,19 @@ size: 3
 
 craftTime: 60
 
+hasLiquids: true
+liquidCapacity: 100
+
 outputLiquid: steam/23
 
 hasPower: false
 
 consumes: {
     liquid: water/23
-    heat: 60
 }
+
+heatRequirement: 60
+maxEfficiency: 1
 
 category: crafting
 
