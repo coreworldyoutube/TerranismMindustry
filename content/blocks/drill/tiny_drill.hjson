@@ -16,7 +16,7 @@ warmupSpeed: 0.02
 
 consumes: {
     liquid: {
-        liquid: water
+        liquid: steam
         amount: 0.13
         booster: true
     }
