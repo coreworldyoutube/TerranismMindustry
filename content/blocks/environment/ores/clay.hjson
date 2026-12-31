@@ -3,7 +3,7 @@ name: clay
 oreDefault: true
 dragMultiplier: 1.5
 speedMultiplier: 1.0
-itemDrop: raw_pyrite
+itemDrop: clay
 playerUnmineable: clay
 oreScale: 19.7
 oreThreshold: 0.917
