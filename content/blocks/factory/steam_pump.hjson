@@ -1,0 +1,23 @@
+type: Pump
+name: Steam_Pump
+description: Uses steam pressure to pump water.
+
+size: 2
+
+pumpAmount: 15
+liquidCapacity: 100
+
+hasPower: false
+
+consumes: {
+    liquid: steam/0.5
+}
+
+category: production
+
+requirements: [
+    copper/30
+    lead/20
+]
+
+alwaysUnlocked: true
