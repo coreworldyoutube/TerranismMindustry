@@ -12,5 +12,7 @@ itemCapacity: 10
 hasPower: false
 
 consumes: {
-    item: coal
+    items: [
+    coal/1
+]
 }
