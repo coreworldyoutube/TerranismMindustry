@@ -1,5 +1,5 @@
 type: HeatCrafter
-name: steam-boiler
+name: Steam_Boiler
 description: Uses thermal energy to produce steam.
 
 size: 3
