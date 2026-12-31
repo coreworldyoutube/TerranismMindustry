@@ -1,0 +1,25 @@
+type: HeatCrafter
+name: steam-boiler
+description: Uses thermal energy to produce steam.
+
+size: 2
+
+craftTime: 60
+
+outputLiquid: steam/0.1
+
+hasPower: false
+
+consumes: {
+    liquid: water/0.1
+    heat: 2
+}
+
+category: crafting
+
+requirements: [
+    copper/20
+    lead/15
+]
+
+alwaysUnlocked: true
