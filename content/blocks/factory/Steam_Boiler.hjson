@@ -6,13 +6,13 @@ size: 3
 
 craftTime: 60
 
-outputLiquid: steam/10
+outputLiquid: steam/23
 
 hasPower: false
 
 consumes: {
-    liquid: water/10
-    heat: 25
+    liquid: water/23
+    heat: 60
 }
 
 category: crafting
