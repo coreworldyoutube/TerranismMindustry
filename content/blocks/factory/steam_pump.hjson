@@ -4,7 +4,7 @@ description: Uses steam pressure to pump water.
 
 size: 2
 
-pumpAmount: 15
+pumpAmount: 1.5
 liquidCapacity: 100
 
 hasPower: false
