@@ -1,6 +1,6 @@
 type: HeatProducer
-name: Coal Heater
-description: coal is heating on front blocks.
+name: coal-heater
+description: Burns coal to produce heat.
 
 size: 1
 
@@ -8,11 +8,16 @@ heatOutput: 20
 warmupRate: 0.01
 
 itemCapacity: 10
-
 hasPower: false
 
-consumes: {
-    items: [
-    coal/1
+category: crafting
+
+requirements: [
+    copper/10
 ]
+
+alwaysUnlocked: true
+
+consumes: {
+    item: coal
 }
